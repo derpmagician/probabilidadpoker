@@ -1,0 +1,62 @@
+[
+  {
+    "rank": 10,
+    "name": "Royal Flush",
+    "description": "A straight flush from Ten to Ace (A-K-Q-J-10 of the same suit).",
+    "example": ["Ah", "Kh", "Qh", "Jh", "Th"]
+  },
+  {
+    "rank": 9,
+    "name": "Straight Flush",
+    "description": "Five cards in sequence, all of the same suit (not including Royal Flush).",
+    "example": ["9c", "8c", "7c", "6c", "5c"]
+  },
+  {
+    "rank": 8,
+    "name": "Four of a Kind",
+    "description": "Four cards of the same rank plus one side card (kicker).",
+    "example": ["Qs", "Qc", "Qd", "Qh", "9s"]
+  },
+  {
+    "rank": 7,
+    "name": "Full House",
+    "description": "Three of a kind plus a pair.",
+    "example": ["Kh", "Kd", "Ks", "7c", "7d"]
+  },
+  {
+    "rank": 6,
+    "name": "Flush",
+    "description": "Five cards of the same suit, not in sequence.",
+    "example": ["2s", "5s", "8s", "Js", "Ks"]
+  },
+  {
+    "rank": 5,
+    "name": "Straight",
+    "description": "Five cards in sequence, of mixed suits.",
+    "example": ["5h", "6d", "7s", "8c", "9h"]
+  },
+  {
+    "rank": 4,
+    "name": "Three of a Kind",
+    "description": "Three cards of the same rank plus two unrelated cards.",
+    "example": ["7h", "7d", "7s", "2c", "Kd"]
+  },
+  {
+    "rank": 3,
+    "name": "Two Pair",
+    "description": "Two different pairs plus one side card.",
+    "example": ["Jh", "Jd", "4s", "4c", "9h"]
+  },
+  {
+    "rank": 2,
+    "name": "One Pair",
+    "description": "Two cards of the same rank plus three unrelated cards.",
+    "example": ["Ac", "Ad", "7s", "5h", "2d"]
+  },
+  {
+    "rank": 1,
+    "name": "High Card",
+    "description": "No combination, the highest card determines the hand strength.",
+    "example": ["As", "Kd", "9h", "6c", "3d"]
+  }
+]
